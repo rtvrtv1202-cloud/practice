@@ -1,0 +1,29 @@
+
+<title>My App - Contact</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 40px; background: #fafafa; color: #222; }
+  nav a { margin-right: 15px; text-decoration: none; color: #007acc; }
+  h1 { color: #007acc; }
+  form { background: white; padding: 20px; border-radius: 10px; border: 1px solid #ddd; max-width: 700px; }
+  label { display: block; margin-top: 10px; }
+  input, textarea { width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: 1px solid #ccc; }
+  button { margin-top: 10px; padding: 10px 20px; background: #007acc; color: white; border: none; border-radius: 5px; cursor: pointer; }
+</style>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <h1>Contact Form</h1>
+  <form onsubmit="alert('This is a demo form.'); return false;">
+    <label>Name:</label>
+    <input type="text" required />
+    <label>Email:</label>
+    <input type="email" required />
+    <label>Message:</label>
+    <textarea rows="5"></textarea>
+    <button>Send</button>
+  </form>
+</body>
+</html>
